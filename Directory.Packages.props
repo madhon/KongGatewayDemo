@@ -1,8 +1,8 @@
 <Project>
   <ItemGroup Condition="'$(MSBuildProjectExtension)' != '.dcproj'">
     <!-- System packages -->
-    <PackageVersion Include="System.Text.Json" Version="11.0.0" />
-    <PackageVersion Include="System.Runtime.Caching" Version="11.0.0" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
+    <PackageVersion Include="System.Runtime.Caching" Version="11.0.1" />
     <!-- Microsoft packages -->
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
     <PackageVersion Include="Microsoft.OpenApi" Version="3.11.1" />
